@@ -1,4 +1,4 @@
-data:extend({{
+data:extend({ {
     type = "bool-setting",
     name = "debug-refining-graph",
     setting_type = "startup",
@@ -58,4 +58,12 @@ data:extend({{
     setting_type = "startup",
     default_value = false,
     order = "bg"
-}})
+}, {
+    type = "double-setting",
+    name = "fluid-requirement-adjustment",
+    setting_type = "startup",
+    default_value = 1,
+    minimum_value = 0.1,
+    maximum_value = 100,
+    order = "bh"
+} })

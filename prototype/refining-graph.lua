@@ -319,7 +319,7 @@ function refining_graph.create_refining_recipe(g, item_name)
         -- But in case game whacks load order, make sure these recipes don't get considered
         auto_recycle = false,
         ingredients = {
-            {type = "fluid", name = "promethium-emulsion", amount = fluid_requirement},
+            {type = "fluid", name = "promethium-emulsion", amount = fluid_requirement * modifiers.fluid_requirement_adjustment},
             {type = "item", name = item_name, amount = 1, quality_max = quality_id_before_final}
         },
         results = {

@@ -62,13 +62,15 @@ function utility.get_startup_settings()
     local refine_multiplier = settings.startup["refining-time-multiplier"].value / 100
     local refine_time_max = settings.startup["refining-time-max"].value * 60
     local modded_science_pack_refine_time = settings.startup["refining-default-science-pack-time"].value * 1
+    local fluid_requirement_adjustment = settings.startup["fluid-requirement-adjustment"].value
     return {
         debug_graph = debug_graph,
         refine_hardness = refine_hardness,
         refine_lean = refine_lean,
         refine_multiplier = refine_multiplier,
         refine_time_max = refine_time_max,
-        modded_science_pack_refine_time = modded_science_pack_refine_time
+        modded_science_pack_refine_time = modded_science_pack_refine_time,
+        fluid_requirement_adjustment = fluid_requirement_adjustment
     }
 end
 
