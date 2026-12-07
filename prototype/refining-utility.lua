@@ -1,3 +1,4 @@
+---@diagnostic disable: undefined-doc-name, undefined-field, unknown-cast-variable
 local refining_utility = {}
 
 -- Ripped out of recycling recipe generation

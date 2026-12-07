@@ -1,3 +1,4 @@
+---@diagnostic disable: undefined-doc-name
 local sounds = {
     --- @type data.Sound
     refinery_pick = {

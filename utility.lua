@@ -1,3 +1,4 @@
+---@diagnostic disable: undefined-field, undefined-doc-name
 local utility = {}
 
 local is_debugging = settings.startup["debug-refining-graph"].value

@@ -1,3 +1,4 @@
+---@diagnostic disable: undefined-doc-name
 --- @class data.ItemPrototype
 --- @field auto_refine? boolean
 --- @field refine_complexity? number

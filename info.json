@@ -1,8 +1,8 @@
 {
     "name": "promethium-quality",
-    "version": "1.0.3",
-    "title": "Promethium is Quality",
-    "author": "HermanyAI",
+    "version": "1.0.4",
+    "title": "Promethium is Quality (branch)",
+    "author": "Morthoron",
     "factorio_version": "2.1",
     "dependencies": [
         "base >= 2.1.7",
