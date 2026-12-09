@@ -15,7 +15,7 @@ data:extend({{
     enabled = false,
     ingredients = {
         {type = "fluid", name = "lubricant", amount = 600},
-        {type = "item", name = "promethium-asteroid-chunk", amount = 1},
+        {type = "item", name = "promethium-asteroid-chunk", amount = 10},
     },
     results = {
         {type = "fluid", name = "promethium-emulsion", amount = 600}
@@ -41,7 +41,7 @@ data:extend({{
     enabled = false,
     ingredients = {
         {type = "fluid", name = "ammonia", amount = 600},
-        {type = "item", name = "promethium-asteroid-chunk", amount = 1},
+        {type = "item", name = "promethium-asteroid-chunk", amount = 10},
     },
     results = {
         {type = "fluid", name = "promethium-emulsion", amount = 600}
